@@ -39,10 +39,10 @@ I sit at the overlap of **AI engineering** and **developer community**:
  
 | Project | What it does | Stack |
 |---|---|---|
-| **LLM Store** | One interface for RAG chat, text-to-SQL, semantic search and document summarisation | Python, LangChain, AWS Bedrock, Chroma, Streamlit, FastAPI |
-| **Agentic Doc Summariser** | Long-document summarisation with chunking, multi-step summaries and source grounding to cut hallucinations | LangGraph, AWS Bedrock (Claude, Mistral) |
-| **ClipYT** | Turns long videos into short clips: transcribes, lets an LLM pick the best moments, auto-cuts with FFmpeg | Python, Speech-to-Text, LLMs, FFmpeg |
-| **Community AI Bots** | Discord bots that answer member FAQs and event questions for a 12K+ community | Python, OpenAI API |
+| [**ClipYT**](https://github.com/carbonxx/ClipYT) | Local-first AI video clipping suite: LLM highlight detection, MediaPipe face tracking, Karaoke subtitles, offline Kokoro TTS & FFmpeg rendering | Python, FastAPI, Next.js, Celery, MediaPipe, FFmpeg |
+| [**Presentation Reviewer**](https://github.com/carbonxx/Presentation-Reviewer) | Live student presentation & pitch evaluation web app with RBAC, 6-criteria weighted peer-review rubrics and ranked leaderboards | Python, Flask, SQLite |
+| [**GhostLobby**](https://github.com/carbonxx/GhostLobby) | Open-source Windows server picker covering 86 global cloud regions via Windows Firewall rules, with quiet-hours timelines and a server recorder | Python, Windows Firewall |
+| [**Code Library**](https://github.com/carbonxx/Code-Library) | Curated collection of core programming language concepts used by learners across the community (12★, 24 forks) | C, C++ |
  
 ---
  
